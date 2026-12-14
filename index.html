@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mahanth Yalla - Projects</title>
+  <title>Projects | Mahanth Yalla</title>
+  <meta name="description" content="Projects by Mahanth Yalla in LLM pre-training, fine-tuning, evaluation, unlearning and computer vision.">
+  <meta name="author" content="Mahanth Yalla">
+  <link rel="canonical" href="https://projects.mahanthyalla.in/">
+  <meta property="og:title" content="Projects | Mahanth Yalla">
+  <meta property="og:description" content="Projects by Mahanth Yalla in LLM pre-training, fine-tuning, evaluation, unlearning and computer vision.">
+  <meta property="og:url" content="https://projects.mahanthyalla.in/">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <style>
@@ -375,19 +382,25 @@
     <aside class="sidebar">
       <div class="sidebar-title">Projects</div>
       <nav class="sidebar-nav" id="sidebarNav">
-        <li><a href="#project-69" class="nav-link active">myT-LLM</a></li>
-        <li><a href="#project-1" class="nav-link">Machine Unlearning</a></li>
+        <li><a href="#project-69" class="nav-link active"><i class="fa-solid fa-star" style="color:#f59e0b;margin-right:6px;"></i>myT-LLM</a></li>
+        <li><a href="#project-70" class="nav-link">ReflectLM-1.5B</a></li>
+        <li><a href="#project-71" class="nav-link">Nyaya Deepam</a></li>
+        <li><a href="#project-1" class="nav-link">LASER (Thesis)</a></li>
+        <li><a href="#project-72" class="nav-link">AMD AI League</a></li>
+        <li><a href="#project-21" class="nav-link">GenAI (LoRA)</a></li>
         <li><a href="#project-24" class="nav-link">Image Captioning</a></li>
-        <li><a href="#project-21" class="nav-link">GenAI</a></li>
         <li><a href="#project-2" class="nav-link">Zero-Shot Unlearning</a></li>
         <li><a href="#project-5" class="nav-link">Game Theory</a></li>
         <li><a href="#project-23" class="nav-link">Image Inpainting</a></li>
         <li><a href="#project-68" class="nav-link">mahaMiniGPT</a></li>
         <li><a href="#project-201" class="nav-link">Deep Learning</a></li>
-        <li><a href="#project-101" class="nav-link">Machine Learning</a></li>
+        <li><a href="#project-101" class="nav-link">BasicML</a></li>
         <li><a href="#project-701" class="nav-link">Pothole Detection</a></li>
         <li><a href="#project-901" class="nav-link">Intruder Alert</a></li>
-        <li><a href="#project-902" class="nav-link">Password Manager</a></li>
+        <li><a href="#project-903" class="nav-link">Disease Diagnosis</a></li>
+        <li><a href="#project-904" class="nav-link">IndicWiki</a></li>
+        <li><a href="#project-902" class="nav-link">PswdMngrAL</a></li>
+        <li><a href="#project-905" class="nav-link">C Animation</a></li>
       </nav>
     </aside>
 
@@ -405,134 +418,219 @@
       <div class="container">
         <div class="projects-grid">
 
-          <!-- myT-LLM: Training a SOTA LLM from Scratch -->
+          <!-- myT-LLM: Pre-Training LLMs from Scratch (15M–1B) -->
           <div class="project-card" id="project-69">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
-              <a href="https://mahanthyalla.in/myt-LLM" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+              <a href="https://mahanthyalla.in/myt-LLM/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-rocket"></i></span>
-                <span style="margin-left:0.7rem;">myT-LLM: Training a SOTA LLM from Scratch</span>
+                <span style="margin-left:0.7rem;">myT-LLM: Pre-Training LLMs from Scratch (15M–1B)</span><span style="display:inline-flex;align-items:center;gap:4px;background:#fef3c7;color:#b45309;border:1px solid #fcd34d;border-radius:999px;padding:2px 10px;font-size:0.78rem;font-weight:600;margin-left:0.75rem;"><i class="fa-solid fa-star"></i> Featured</span>
               </a>
-              <span class="project-status in-progress" style="margin-left:1.1rem;"><i class="fa-solid fa-spinner"></i> In Progress</span>
-              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025–Present</span>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025–2026</span>
             </div>
 
             <!-- Row 2: Keyword tags left, Key insights right -->
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
-                <span class="keyword">LLM</span>
-              <span class="keyword">SOTA</span>
-              <span class="keyword">From Scratch</span>
+                <span class="keyword">LLM Pre-Training</span>
+              <span class="keyword">PyTorch</span>
+              <span class="keyword">FlashAttention</span>
+              <span class="keyword">AMD MI300X</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-bolt"></i> Flash Attention</span>
-              <span class="meta-item"><i class="fa-solid fa-layer-group"></i> LLaMA Arch</span>
-              <span class="meta-item"><i class="fa-solid fa-microchip"></i> GPU Optimized</span>
+                <span class="meta-item"><i class="fa-solid fa-layer-group"></i> 35+ Models (15M–1B)</span>
+              <span class="meta-item"><i class="fa-solid fa-chart-line"></i> 43.3% Avg5 (392M)</span>
+              <span class="meta-item"><i class="fa-solid fa-microchip"></i> ~450 GPU-hours</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Scaled-up successor to mahaMiniGPT for training a SOTA decoder-only Transformer from first principles.
-Integrates modern techniques like Flash Attention, SwiGLU, RMSNorm, and GQA for efficient pre-training.
-A full-stack, research-grade framework for reproducibility and understanding of modern LLMs.
+              Built a decoder-only Transformer pre-training framework from scratch in PyTorch (FlashAttention, GQA, RoPE, RMSNorm, SwiGLU, KV cache) chosen with 55 ablations.
+Trained 35+ models (15M to 1B parameters) on AMD MI300X GPUs in bf16 (~83K tok/s for 390M) and released <b>8 models on Hugging Face</b> with a 6-page technical report.
+Zero-shot lm-evaluation-harness 5-task average on 392M reached <b>43.3%</b>, ahead of Cerebras-GPT-590M (42.0%) and token-matched Pythia-410M (40.4%).
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
             <div class="project-links" style="display:flex;gap:0.9rem;">
-              <a href="https://mahanthyalla.in/myt-LLM" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+              <a href="https://mahanthyalla.in/myt-LLM/" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://mahanthyalla.in/myt-LLM/paper/myT_LLM_Technical_Report.pdf" class="link-btn"><i class="fa-solid fa-file"></i> Report</a>
             <a href="https://github.com/Mahanth-Maha/myt-LLM" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://huggingface.co/collections/myalla/myt-llm-6b1cd9826175265f252ca3e7" class="link-btn" target="_blank" rel="noreferrer"><i class="fa-solid fa-cube"></i> Model</a>
             </div>
           </div>
 
 
-          <!-- M.Tech Research: Machine Unlearning in Vision Transformer -->
+          <!-- ReflectLM-1.5B: Tool-Calling Small LLM -->
+          <div class="project-card" id="project-70">
+            <!-- Row 1: Title left, Status, Date right -->
+            <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
+              <a href="https://huggingface.co/myalla/ReflectLM-1.5B" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+                <span class="project-icon"><i class="fa-solid fa-wrench"></i></span>
+                <span style="margin-left:0.7rem;">ReflectLM-1.5B: Tool-Calling Small LLM</span>
+              </a>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2026</span>
+            </div>
+
+            <!-- Row 2: Keyword tags left, Key insights right -->
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
+              <div class="keywords" style="display:flex;gap:0.5rem;">
+                <span class="keyword">Tool Calling</span>
+              <span class="keyword">Agentic AI</span>
+              <span class="keyword">SFT</span>
+              <span class="keyword">vLLM</span>
+              </div>
+              <div style="display:flex;gap:0.6rem;">
+                <span class="meta-item"><i class="fa-solid fa-arrow-trend-up"></i> BFCL 83.9 → 87.4</span>
+              <span class="meta-item"><i class="fa-solid fa-database"></i> 214K SFT Mix</span>
+              <span class="meta-item"><i class="fa-solid fa-check-double"></i> 22% Fewer Errors</span>
+              </div>
+            </div>
+
+            <!-- Row 3-4: Text about project -->
+            <div class="project-description" style="margin-bottom:1rem;">
+              Fine-tuned <b>Qwen2.5-1.5B-Instruct</b> into a tool-calling base for agentic AI using a 214K-example SFT mix: synthetic dialogues from a Qwen2.5-14B teacher on 4 GPUs with vLLM, APIGen calls with reasoning traces, and no-tool negatives.
+Improved BFCL non-live AST from 83.9 to <b>87.4</b> (22% fewer errors, 26% fewer on parallel calls) and NexusRaven exact call match from 50.3 to 53.1 over the stock model.
+            </div>
+
+            <!-- Row 5: Project webpage, Report, GitHub -->
+            <div class="project-links" style="display:flex;gap:0.9rem;">
+              <a href="https://huggingface.co/myalla/ReflectLM-1.5B" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://github.com/Mahanth-Maha/ReflectLM" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://huggingface.co/myalla/ReflectLM-1.5B" class="link-btn" target="_blank" rel="noreferrer"><i class="fa-solid fa-cube"></i> Model</a>
+            </div>
+          </div>
+
+
+          <!-- Nyaya Deepam: Multilingual Legal Assistant (Databricks Hackathon 2026) -->
+          <div class="project-card" id="project-71">
+            <!-- Row 1: Title left, Status, Date right -->
+            <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
+              <a href="https://github.com/Mahanth-Maha/DataBricks_Hackathon_2K26" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+                <span class="project-icon"><i class="fa-solid fa-scale-balanced"></i></span>
+                <span style="margin-left:0.7rem;">Nyaya Deepam: Multilingual Legal Assistant (Databricks Hackathon 2026)</span>
+              </a>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2026</span>
+            </div>
+
+            <!-- Row 2: Keyword tags left, Key insights right -->
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
+              <div class="keywords" style="display:flex;gap:0.5rem;">
+                <span class="keyword">Databricks</span>
+              <span class="keyword">Delta Lake</span>
+              <span class="keyword">RAG</span>
+              <span class="keyword">Multilingual LLM</span>
+              </div>
+              <div style="display:flex;gap:0.6rem;">
+                <span class="meta-item"><i class="fa-solid fa-language"></i> Multilingual</span>
+              <span class="meta-item"><i class="fa-solid fa-book-open"></i> Indian Criminal Law</span>
+              </div>
+            </div>
+
+            <!-- Row 3-4: Text about project -->
+            <div class="project-description" style="margin-bottom:1rem;">
+              Built <b>Nyaya Deepam</b> for the Databricks Hackathon 2026: a multilingual legal assistant for Indian criminal law backed by Databricks Delta Lake and retrieval-augmented generation.
+            </div>
+
+            <!-- Row 5: Project webpage, Report, GitHub -->
+            <div class="project-links" style="display:flex;gap:0.9rem;">
+              <a href="https://github.com/Mahanth-Maha/DataBricks_Hackathon_2K26" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://github.com/Mahanth-Maha/DataBricks_Hackathon_2K26" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+
+
+          <!-- LASER: Zero-Shot Class Unlearning in Vision Transformers (M.Tech Thesis) -->
           <div class="project-card" id="project-1">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://mahanthyalla.in/Unlearn/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-eraser"></i></span>
-                <span style="margin-left:0.7rem;">M.Tech Research: Machine Unlearning in Vision Transformer</span>
+                <span style="margin-left:0.7rem;">LASER: Zero-Shot Class Unlearning in Vision Transformers (M.Tech Thesis)</span>
               </a>
-              <span class="project-status in-progress" style="margin-left:1.1rem;"><i class="fa-solid fa-spinner"></i> In Progress</span>
-              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025–Present</span>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025–2026</span>
             </div>
 
             <!-- Row 2: Keyword tags left, Key insights right -->
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
-                <span class="keyword">Unlearning</span>
-              <span class="keyword">ViT</span>
-              <span class="keyword">ZeroShot</span>
+                <span class="keyword">Machine Unlearning</span>
+              <span class="keyword">Vision Transformers</span>
+              <span class="keyword">Zero-Shot</span>
+              <span class="keyword">LoRA</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-zap"></i> Performance</span>
-              <span class="meta-item"><i class="fa-solid fa-lock"></i> Privacy</span>
-              <span class="meta-item"><i class="fa-solid fa-bolt"></i> Fast Convergence</span>
+                <span class="meta-item"><i class="fa-solid fa-check-double"></i> 0% Forget Acc</span>
+              <span class="meta-item"><i class="fa-solid fa-shield"></i> -0.19 pp Retain</span>
+              <span class="meta-item"><i class="fa-solid fa-bolt"></i> 136× Faster</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Efficient unlearning framework with error-maximizing noise generation.
-Fast unlearning without full retraining while maintaining optimal performance.
-Designed for GDPR compliance and model privacy preservation.
+              M.Tech thesis at IISc Bengaluru (under Prof. R. Venkatesh Babu). Proposed <b>LASER</b> (Layer-Aware Selective Erasure via Residual editing), a zero-shot, data-free method that erases an entire class from a trained ViT using low-rank residual edits.
+Drove forget accuracy to <b>0%</b> on ImageNet-1k with ViT-B/16 at only a 0.19 pp retain-accuracy drop in a median 2.2 h per deletion on one GPU (<b>136× faster</b> than retraining; preprint).
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
             <div class="project-links" style="display:flex;gap:0.9rem;">
               <a href="https://mahanthyalla.in/Unlearn/" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://mahanthyalla.in/Unlearn/laser.pdf" class="link-btn"><i class="fa-solid fa-file"></i> Report</a>
             <a href="https://github.com/Mahanth-Maha/Unlearn" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
             </div>
           </div>
 
 
-          <!-- Image Captioning using ViT Encoder and GPT Decoders -->
-          <div class="project-card" id="project-24">
+          <!-- AMD AI Premier League 2025: Qwen3-4B Q&A Agents -->
+          <div class="project-card" id="project-72">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
-              <a href="https://mahanthyalla.in/image-captioning-ViT-GPT/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
-                <span class="project-icon"><i class="fa-solid fa-closed-captioning"></i></span>
-                <span style="margin-left:0.7rem;">Image Captioning using ViT Encoder and GPT Decoders</span>
+              <a href="https://github.com/Mahanth-Maha/AMD-AI-Hackathon" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+                <span class="project-icon"><i class="fa-solid fa-robot"></i></span>
+                <span style="margin-left:0.7rem;">AMD AI Premier League 2025: Qwen3-4B Q&A Agents</span>
               </a>
-              <span class="project-status in-progress" style="margin-left:1.1rem;"><i class="fa-solid fa-spinner"></i> In Progress</span>
-              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025–Present</span>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025</span>
             </div>
 
             <!-- Row 2: Keyword tags left, Key insights right -->
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
-                <span class="keyword">ViT</span>
-              <span class="keyword">Image Captioning</span>
-              <span class="keyword">Computer Vision</span>
+                <span class="keyword">LoRA SFT</span>
+              <span class="keyword">GRPO</span>
+              <span class="keyword">Qwen3-4B</span>
+              <span class="keyword">Agents</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-eye"></i> ViT Encoders - GPT Decoders</span>
-              <span class="meta-item"><i class="fa-solid fa-bolt"></i> DDP Training</span>
+                <span class="meta-item"><i class="fa-solid fa-brain"></i> SFT + GRPO</span>
+              <span class="meta-item"><i class="fa-solid fa-microchip"></i> AMD ROCm</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              An end-to-end implementation of modern Vision Transformer (ViT) architectures like DeiT, Swin, and DINO for image captioning.
-Focuses on comparing different visual encoders with a Transformer-based text decoder on benchmark datasets like COCO and Flickr30k.
+              Fine-tuned <b>Qwen3-4B</b> question-generation and answering agents using LoRA SFT and GRPO for the AMD AI Premier League 2025.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
             <div class="project-links" style="display:flex;gap:0.9rem;">
-              <a href="https://mahanthyalla.in/image-captioning-ViT-GPT/" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
-            <a href="https://github.com/Mahanth-Maha/image-captioning-ViT-GPT" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://github.com/Mahanth-Maha/AMD-AI-Hackathon" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://github.com/Mahanth-Maha/AMD-AI-Hackathon" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
             </div>
           </div>
 
 
-          <!-- GenAI: LoRA Fine-tuning for Code Generation -->
+          <!-- GenAI: LoRA Fine-Tuning of Qwen2.5-7B for Python Code -->
           <div class="project-card" id="project-21">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://mahanthyalla.in/GenAI/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-brain"></i></span>
-                <span style="margin-left:0.7rem;">GenAI: LoRA Fine-tuning for Code Generation</span>
+                <span style="margin-left:0.7rem;">GenAI: LoRA Fine-Tuning of Qwen2.5-7B for Python Code</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025</span>
@@ -542,23 +640,21 @@ Focuses on comparing different visual encoders with a Transformer-based text dec
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">LoRA</span>
+              <span class="keyword">QLoRA</span>
               <span class="keyword">PEFT</span>
-              <span class="keyword">NLP</span>
-              <span class="keyword">LLM</span>
-              <span class="keyword">GenAI</span>
+              <span class="keyword">Qwen2.5-7B</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-trophy"></i> 93.3% Success</span>
-              <span class="meta-item"><i class="fa-solid fa-flask"></i> Ablation Study</span>
-              <span class="meta-item"><i class="fa-solid fa-code"></i> Qwen 2.5 7B</span>
+                <span class="meta-item"><i class="fa-solid fa-trophy"></i> 90% Exec Success</span>
+              <span class="meta-item"><i class="fa-solid fa-flask"></i> 50+ Configs Swept</span>
+              <span class="meta-item"><i class="fa-solid fa-code"></i> r=8, α=16</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Systematic exploration of LoRA hyperparameters for fine-tuning the Qwen 2.5 7B model.
-Detailed ablation studies on PEFT and LoRA settings for efficient, scalable Python code generation.
-Achieved up to <b>93.34% execution success rate</b> using the flytech/python-codes-25k dataset.
+              Fine-tuned <b>Qwen2.5-7B</b> for Python code generation with PEFT LoRA and QLoRA (NF4), sweeping 50+ rank and alpha configurations scored on code similarity and execution success.
+Best configuration (r=8, α=16) reached <b>90% execution success</b> and 30.9 BLEU on held-out Python tasks.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -570,13 +666,52 @@ Achieved up to <b>93.34% execution success rate</b> using the flytech/python-cod
           </div>
 
 
-          <!-- Zero-Shot Machine Unlearning -->
+          <!-- Image Captioning using ViT Encoders and GPT Decoder -->
+          <div class="project-card" id="project-24">
+            <!-- Row 1: Title left, Status, Date right -->
+            <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
+              <a href="https://mahanthyalla.in/image-captioning-ViT-GPT/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+                <span class="project-icon"><i class="fa-solid fa-closed-captioning"></i></span>
+                <span style="margin-left:0.7rem;">Image Captioning using ViT Encoders and GPT Decoder</span>
+              </a>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025</span>
+            </div>
+
+            <!-- Row 2: Keyword tags left, Key insights right -->
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
+              <div class="keywords" style="display:flex;gap:0.5rem;">
+                <span class="keyword">ViT</span>
+              <span class="keyword">Image Captioning</span>
+              <span class="keyword">DDP</span>
+              <span class="keyword">Computer Vision</span>
+              </div>
+              <div style="display:flex;gap:0.6rem;">
+                <span class="meta-item"><i class="fa-solid fa-eye"></i> ViT / DeiT / Swin / PVT</span>
+              <span class="meta-item"><i class="fa-solid fa-bolt"></i> DDP Training</span>
+              </div>
+            </div>
+
+            <!-- Row 3-4: Text about project -->
+            <div class="project-description" style="margin-bottom:1rem;">
+              End-to-end image captioning comparing ViT, DeiT, Swin, and PVT visual encoders with a GPT decoder trained from scratch using distributed data parallel (DDP).
+            </div>
+
+            <!-- Row 5: Project webpage, Report, GitHub -->
+            <div class="project-links" style="display:flex;gap:0.9rem;">
+              <a href="https://mahanthyalla.in/image-captioning-ViT-GPT/" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://github.com/Mahanth-Maha/image-captioning-ViT-GPT" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+
+
+          <!-- Zero-Shot Class Unlearning in CNNs -->
           <div class="project-card" id="project-2">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://mahanthyalla.in/ZeroShotUnlearning/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-user-secret"></i></span>
-                <span style="margin-left:0.7rem;">Zero-Shot Machine Unlearning</span>
+                <span style="margin-left:0.7rem;">Zero-Shot Class Unlearning in CNNs</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025</span>
@@ -586,23 +721,19 @@ Achieved up to <b>93.34% execution success rate</b> using the flytech/python-cod
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">Unlearning</span>
-              <span class="keyword">GDPR</span>
               <span class="keyword">Zero-Shot</span>
+              <span class="keyword">CNNs</span>
               <span class="keyword">Privacy</span>
-              <span class="keyword">ML Safety</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
                 <span class="meta-item"><i class="fa-solid fa-check-double"></i> ≈0% Forget Acc</span>
               <span class="meta-item"><i class="fa-solid fa-shield"></i> Data-Free</span>
-              <span class="meta-item"><i class="fa-solid fa-database"></i> ImageNet Scale</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Data-free class impressions framework for selective model forgetting.
-Achieves ≈0% accuracy on forget classes without original training data while maintaining performance.
-Proven effectiveness from MNIST to ImageNet across LeNet5 to ResNet50.
+              Targeted, zero-shot class unlearning in pretrained CNNs (LeNet5, KarpathyNet, AlexNet, ResNet) using class impressions without original training data.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -614,13 +745,13 @@ Proven effectiveness from MNIST to ImageNet across LeNet5 to ResNet50.
           </div>
 
 
-          <!-- Game Theory Mini Project 2025 -->
+          <!-- Voluntary Carbon Market in Agriculture (Game Theory) -->
           <div class="project-card" id="project-5">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://mahanthyalla.in/GameTheory2025MiniProject/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-sitemap"></i></span>
-                <span style="margin-left:0.7rem;">Game Theory Mini Project 2025</span>
+                <span style="margin-left:0.7rem;">Voluntary Carbon Market in Agriculture (Game Theory)</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025</span>
@@ -630,20 +761,18 @@ Proven effectiveness from MNIST to ImageNet across LeNet5 to ResNet50.
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">Game Theory</span>
-              <span class="keyword">Nash Eq.</span>
-              <span class="keyword">Coalition</span>
-              <span class="keyword">Modeling</span>
+              <span class="keyword">Mechanism Design</span>
+              <span class="keyword">Cooperative Games</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-chess"></i> Strategic Modeling</span>
-              <span class="meta-item"><i class="fa-solid fa-chart-line"></i> Cooperative Game Theory</span>
+                <span class="meta-item"><i class="fa-solid fa-chess"></i> Mechanism Design</span>
+              <span class="meta-item"><i class="fa-solid fa-chart-line"></i> Coalition Modeling</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Strategic game analysis and mathematical modeling using game theoretic principles.
-Exploration of Nash equilibrium, strategic interactions, and comprehensive game simulations.
+              IISc Game Theory course project: modelled farmer coalitions and designed incentive mechanisms for a voluntary carbon market in sustainable agriculture.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -655,13 +784,13 @@ Exploration of Nash equilibrium, strategic interactions, and comprehensive game 
           </div>
 
 
-          <!-- Image Inpainting -->
+          <!-- Image Inpainting with Detection and Diffusion -->
           <div class="project-card" id="project-23">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://mahanthyalla.in/Inpainting/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-image"></i></span>
-                <span style="margin-left:0.7rem;">Image Inpainting</span>
+                <span style="margin-left:0.7rem;">Image Inpainting with Detection and Diffusion</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2025</span>
@@ -671,39 +800,37 @@ Exploration of Nash equilibrium, strategic interactions, and comprehensive game 
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">Inpainting</span>
-              <span class="keyword">DDPMs</span>
-              <span class="keyword">CV</span>
-              <span class="keyword">Image Proc.</span>
-              <span class="keyword">Deep Learning</span>
+              <span class="keyword">Diffusion</span>
+              <span class="keyword">Object Detection</span>
+              <span class="keyword">Computer Vision</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-paintbrush"></i> Seamless Restoration</span>
-              <span class="meta-item"><i class="fa-solid fa-microchip"></i> DDPM-based</span>
+                <span class="meta-item"><i class="fa-solid fa-paintbrush"></i> Object Removal/Replace</span>
+              <span class="meta-item"><i class="fa-solid fa-microchip"></i> Diffusion-Based</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Deep learning-based image inpainting for content restoration and reconstruction.
-Leverages DDPM and advanced architectures for natural and seamless image completion.
+              Team project: an image editor that removes or replaces objects using object detection and diffusion-based inpainting for natural scene restoration.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
             <div class="project-links" style="display:flex;gap:0.9rem;">
               <a href="https://mahanthyalla.in/Inpainting/" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
             <a href="https://github.com/Mahanth-Maha/Inpainting" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
-            <a href="https://github.com/Mahanth-Maha/Inpainting#demo" class="link-btn" target="_blank"><i class="fa-solid fa-play"></i> Demo</a>
+            <a href="https://github.com/Mahanth-Maha/Inpainting#demo" class="link-btn" target="_blank" rel="noreferrer"><i class="fa-solid fa-play"></i> Demo</a>
             </div>
           </div>
 
 
-          <!-- mahaMiniGPT: Building a Transformer from Scratch -->
+          <!-- mahaMiniGPT: Building a Mini GPT Step by Step -->
           <div class="project-card" id="project-68">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://mahanthyalla.in/mahaMiniGPT/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-puzzle-piece"></i></span>
-                <span style="margin-left:0.7rem;">mahaMiniGPT: Building a Transformer from Scratch</span>
+                <span style="margin-left:0.7rem;">mahaMiniGPT: Building a Mini GPT Step by Step</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2024–2025</span>
@@ -716,20 +843,16 @@ Leverages DDPM and advanced architectures for natural and seamless image complet
               <span class="keyword">LLM</span>
               <span class="keyword">From Scratch</span>
               <span class="keyword">PyTorch</span>
-              <span class="keyword">NLP</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-magnifying-glass"></i> Component-wise Analysis</span>
-              <span class="meta-item"><i class="fa-solid fa-arrow-up-right-dots"></i> Empirical Study</span>
+                <span class="meta-item"><i class="fa-solid fa-magnifying-glass"></i> Bigram to GPT</span>
               <span class="meta-item"><i class="fa-brands fa-python"></i> Pure PyTorch</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              An educational project to demystify the Transformer architecture by building it step-by-step.
-Empirically measures the impact of each component—from basic attention to modern optimizations.
-Serves as a "living research notebook" to provide data-driven answers to core architectural questions.
+              Step-by-step character-level language models, from bigrams and MLPs to a small GPT, written from scratch in PyTorch to empirically study each Transformer component.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -741,13 +864,13 @@ Serves as a "living research notebook" to provide data-driven answers to core ar
           </div>
 
 
-          <!-- Deep Learning Foundations: Code Implementations -->
+          <!-- Deep Learning Foundations: From-Scratch Implementations -->
           <div class="project-card" id="project-201">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://github.com/Mahanth-Maha/DeepLearn" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-gears"></i></span>
-                <span style="margin-left:0.7rem;">Deep Learning Foundations: Code Implementations</span>
+                <span style="margin-left:0.7rem;">Deep Learning Foundations: From-Scratch Implementations</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2024–2025</span>
@@ -758,7 +881,7 @@ Serves as a "living research notebook" to provide data-driven answers to core ar
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">Deep Learning</span>
               <span class="keyword">From Scratch</span>
-              <span class="keyword">Algorithms</span>
+              <span class="keyword">Autograd</span>
               <span class="keyword">Neural Networks</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
@@ -768,8 +891,7 @@ Serves as a "living research notebook" to provide data-driven answers to core ar
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              A collection of repositories including <b>BasicML</b> and <b>DeepLearn</b> that implement fundamental and Deep Learning algorithms from scratch.
-Focuses on building a strong foundational understanding using primarily Python and NumPy.
+              Collection of from-scratch Deep Learning implementations (autograd, optimizers, MLPs, CNNs) in Python and NumPy/PyTorch.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -780,13 +902,13 @@ Focuses on building a strong foundational understanding using primarily Python a
           </div>
 
 
-          <!-- BasicML: Machine Learning From Scratch -->
+          <!-- BasicML (MahaML): Machine Learning From Scratch -->
           <div class="project-card" id="project-101">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://github.com/Mahanth-Maha/BasicML" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-calculator"></i></span>
-                <span style="margin-left:0.7rem;">BasicML: Machine Learning From Scratch</span>
+                <span style="margin-left:0.7rem;">BasicML (MahaML): Machine Learning From Scratch</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2024</span>
@@ -799,10 +921,9 @@ Focuses on building a strong foundational understanding using primarily Python a
               <span class="keyword">Algorithms</span>
               <span class="keyword">From Scratch</span>
               <span class="keyword">NumPy</span>
-              <span class="keyword">Python</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-chart-line"></i> Linear Models</span>
+                <span class="meta-item"><i class="fa-solid fa-chart-line"></i> Linear & SVM</span>
               <span class="meta-item"><i class="fa-solid fa-circle-nodes"></i> Clustering</span>
               <span class="meta-item"><i class="fa-solid fa-sitemap"></i> Decision Trees</span>
               </div>
@@ -810,8 +931,7 @@ Focuses on building a strong foundational understanding using primarily Python a
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              A foundational repository implementing classic Machine Learning algorithms from the ground up using Python and NumPy.
-Focuses on understanding the core mechanics of models like Linear Regression, K-Means, and more.
+              Foundational repository implementing classic Machine Learning algorithms (regression, SVM, decision trees, k-NN, naive Bayes, k-means) from the ground up in Python and NumPy.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -822,13 +942,13 @@ Focuses on understanding the core mechanics of models like Linear Regression, K-
           </div>
 
 
-          <!-- Pothole Detection - (UG) Final Year Project -->
+          <!-- Pothole Detection — B.Tech Final Year Project -->
           <div class="project-card" id="project-701">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
               <a href="https://github.com/Mahanth-Maha/PHD_FYP" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-road"></i></span>
-                <span style="margin-left:0.7rem;">Pothole Detection - (UG) Final Year Project</span>
+                <span style="margin-left:0.7rem;">Pothole Detection — B.Tech Final Year Project</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2022–2023</span>
@@ -838,22 +958,19 @@ Focuses on understanding the core mechanics of models like Linear Regression, K-
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">Pothole Detection</span>
-              <span class="keyword">CV</span>
-              <span class="keyword">Deep Learning</span>
-              <span class="keyword">Road Safety</span>
-              <span class="keyword">Image Proc.</span>
+              <span class="keyword">Computer Vision</span>
+              <span class="keyword">OpenCV</span>
+              <span class="keyword">TensorFlow</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-car"></i> Real-time</span>
-              <span class="meta-item"><i class="fa-solid fa-location-dot"></i> Geo-tagging</span>
+                <span class="meta-item"><i class="fa-solid fa-car"></i> Real-Time</span>
+              <span class="meta-item"><i class="fa-solid fa-location-dot"></i> Geo-Tagging</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Final Year Project focused on detection of road potholes using computer vision and deep learning.
-Analyzes real-time images/video feeds to identify and locate potholes on urban and rural roads.
-Includes severity scoring and geo-tagging for actionable road maintenance insights.
+              B.Tech final year project using OpenCV and TensorFlow to detect road potholes from images and video feeds with severity scoring and geo-tagged map updates.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -880,23 +997,19 @@ Includes severity scoring and geo-tagging for actionable road maintenance insigh
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">Raspberry Pi</span>
-              <span class="keyword">CV</span>
               <span class="keyword">IoT</span>
-              <span class="keyword">Security</span>
               <span class="keyword">PIR Sensor</span>
+              <span class="keyword">Security</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-camera"></i> Image/Video</span>
-              <span class="meta-item"><i class="fa-solid fa-bell"></i> Email Alerts</span>
+                <span class="meta-item"><i class="fa-solid fa-camera"></i> Image/Video Capture</span>
+              <span class="meta-item"><i class="fa-solid fa-bell"></i> Automated Alerts</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              IoT-based security system for intruder detection and surveillance using Raspberry Pi.
-Upgraded from Arduino version with PIR sensor integration for motion detection.
-Captures images/videos on motion trigger and sends email notifications with visual evidence.
-Features camera module, email alerting system, and real-time monitoring capabilities.
+              IoT security system built on Raspberry Pi with PIR motion detection, camera capture, and automated email alerts with visual evidence.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
@@ -907,13 +1020,89 @@ Features camera module, email alerting system, and real-time monitoring capabili
           </div>
 
 
-          <!-- Password Manager with Auto-Lock (PswdMngrAL) -->
+          <!-- Early-Stage Disease Diagnosis via Nail Image Processing -->
+          <div class="project-card" id="project-903">
+            <!-- Row 1: Title left, Status, Date right -->
+            <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
+              <a href="https://github.com/Mahanth-Maha" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+                <span class="project-icon"><i class="fa-solid fa-stethoscope"></i></span>
+                <span style="margin-left:0.7rem;">Early-Stage Disease Diagnosis via Nail Image Processing</span>
+              </a>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2022</span>
+            </div>
+
+            <!-- Row 2: Keyword tags left, Key insights right -->
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
+              <div class="keywords" style="display:flex;gap:0.5rem;">
+                <span class="keyword">Machine Learning</span>
+              <span class="keyword">Image Processing</span>
+              <span class="keyword">Healthcare</span>
+              </div>
+              <div style="display:flex;gap:0.6rem;">
+                <span class="meta-item"><i class="fa-solid fa-laptop-medical"></i> Web Application</span>
+              <span class="meta-item"><i class="fa-solid fa-eye"></i> Nail Imaging</span>
+              </div>
+            </div>
+
+            <!-- Row 3-4: Text about project -->
+            <div class="project-description" style="margin-bottom:1rem;">
+              Early-stage disease diagnosis system using human nail image processing and machine learning, packaged as an interactive web application.
+            </div>
+
+            <!-- Row 5: Project webpage, Report, GitHub -->
+            <div class="project-links" style="display:flex;gap:0.9rem;">
+              <a href="https://github.com/Mahanth-Maha" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            </div>
+          </div>
+
+
+          <!-- IndicWiki: Telugu Wikipedia Pipelines (Birds & Padma Awards) -->
+          <div class="project-card" id="project-904">
+            <!-- Row 1: Title left, Status, Date right -->
+            <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
+              <a href="https://github.com/Mahanth-Maha/padmaAwards" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+                <span class="project-icon"><i class="fa-solid fa-globe"></i></span>
+                <span style="margin-left:0.7rem;">IndicWiki: Telugu Wikipedia Pipelines (Birds & Padma Awards)</span>
+              </a>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2022</span>
+            </div>
+
+            <!-- Row 2: Keyword tags left, Key insights right -->
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
+              <div class="keywords" style="display:flex;gap:0.5rem;">
+                <span class="keyword">Data Analytics</span>
+              <span class="keyword">NLP</span>
+              <span class="keyword">IndicWiki</span>
+              <span class="keyword">IIIT Hyderabad</span>
+              </div>
+              <div style="display:flex;gap:0.6rem;">
+                <span class="meta-item"><i class="fa-solid fa-feather"></i> ~12,500 Birds Articles</span>
+              <span class="meta-item"><i class="fa-solid fa-award"></i> ~4,500 Padma Awards</span>
+              </div>
+            </div>
+
+            <!-- Row 3-4: Text about project -->
+            <div class="project-description" style="margin-bottom:1rem;">
+              Data analytics internship project at IIIT Hyderabad to improve Telugu Wikipedia coverage at scale: built automated domain pipelines for Birds (~12,500 articles) and Padma Awards (~4,500 articles).
+            </div>
+
+            <!-- Row 5: Project webpage, Report, GitHub -->
+            <div class="project-links" style="display:flex;gap:0.9rem;">
+              <a href="https://github.com/Mahanth-Maha/padmaAwards" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://github.com/Mahanth-Maha/padmaAwards" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+
+
+          <!-- PswdMngrAL: Encrypted Password Manager with Auto-Login -->
           <div class="project-card" id="project-902">
             <!-- Row 1: Title left, Status, Date right -->
             <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
-              <a href="https://github.com/Mahanth-Maha/PswdMngrAL" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+              <a href="https://mahanthyalla.in/PswdMngrAL/" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
                 <span class="project-icon"><i class="fa-solid fa-key"></i></span>
-                <span style="margin-left:0.7rem;">Password Manager with Auto-Lock (PswdMngrAL)</span>
+                <span style="margin-left:0.7rem;">PswdMngrAL: Encrypted Password Manager with Auto-Login</span>
               </a>
               <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
               <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2021</span>
@@ -923,27 +1112,64 @@ Features camera module, email alerting system, and real-time monitoring capabili
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
               <div class="keywords" style="display:flex;gap:0.5rem;">
                 <span class="keyword">Security</span>
-              <span class="keyword">AES Encryption</span>
-              <span class="keyword">Cryptography</span>
-              <span class="keyword">Privacy</span>
+              <span class="keyword">AES-256</span>
+              <span class="keyword">SHA-256</span>
+              <span class="keyword">Desktop App</span>
               </div>
               <div style="display:flex;gap:0.6rem;">
-                <span class="meta-item"><i class="fa-solid fa-lock"></i> Encryption</span>
-              <span class="meta-item"><i class="fa-solid fa-shield"></i> SHA-256</span>
+                <span class="meta-item"><i class="fa-solid fa-lock"></i> AES-256 Offline Vault</span>
+              <span class="meta-item"><i class="fa-solid fa-shield"></i> Auto-Lock</span>
               </div>
             </div>
 
             <!-- Row 3-4: Text about project -->
             <div class="project-description" style="margin-bottom:1rem;">
-              Secure password management application with strong encryption and auto-lock functionality.
-Implements AES-256 encryption for offline password storage with SHA-256 hashing.
-Features intelligent auto-lock on inactivity, password generator, and hierarchical organization.
+              Personal project: an offline encrypted password manager using AES-256 and SHA-256 with auto-login, password generation, and automatic inactivity lock.
             </div>
 
             <!-- Row 5: Project webpage, Report, GitHub -->
             <div class="project-links" style="display:flex;gap:0.9rem;">
-              <a href="https://github.com/Mahanth-Maha/PswdMngrAL" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+              <a href="https://mahanthyalla.in/PswdMngrAL/" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
             <a href="https://github.com/Mahanth-Maha/PswdMngrAL" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+
+
+          <!-- Battlefield Scene Animation in Pure C (graphics.h) -->
+          <div class="project-card" id="project-905">
+            <!-- Row 1: Title left, Status, Date right -->
+            <div style="display:flex;align-items:center;margin-bottom:0.5rem;">
+              <a href="https://github.com/Mahanth-Maha/My_C_Prog/tree/main/Projects_In_C" target="_blank" style="font-family:'Playfair Display',serif;font-size:1.26rem;font-weight:700;color:#1a2233;text-decoration:none;display:flex;align-items:center;flex:1;">
+                <span class="project-icon"><i class="fa-solid fa-film"></i></span>
+                <span style="margin-left:0.7rem;">Battlefield Scene Animation in Pure C (graphics.h)</span>
+              </a>
+              <span class="project-status completed" style="margin-left:1.1rem;"><i class="fa-solid fa-check"></i> Completed</span>
+              <span style="margin-left:1.5rem;min-width:80px;text-align:right;font-size:0.97rem;color:#888;">2019</span>
+            </div>
+
+            <!-- Row 2: Keyword tags left, Key insights right -->
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;">
+              <div class="keywords" style="display:flex;gap:0.5rem;">
+                <span class="keyword">C Programming</span>
+              <span class="keyword">graphics.h</span>
+              <span class="keyword">Animation</span>
+              </div>
+              <div style="display:flex;gap:0.6rem;">
+                <span class="meta-item"><i class="fa-solid fa-code"></i> Zero Game Engines</span>
+              <span class="meta-item"><i class="fa-brands fa-youtube"></i> YouTube Demo</span>
+              </div>
+            </div>
+
+            <!-- Row 3-4: Text about project -->
+            <div class="project-description" style="margin-bottom:1rem;">
+              Recreated a Battlefield scene as an animation entirely in C using only <code>graphics.h</code> without external libraries or game engines.
+            </div>
+
+            <!-- Row 5: Project webpage, Report, GitHub -->
+            <div class="project-links" style="display:flex;gap:0.9rem;">
+              <a href="https://github.com/Mahanth-Maha/My_C_Prog/tree/main/Projects_In_C" class="link-btn"><i class="fa-solid fa-globe"></i> Project</a>
+            <a href="https://github.com/Mahanth-Maha/My_C_Prog/tree/main/Projects_In_C" class="link-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.youtube.com/watch?v=dWvwoZclnEs" class="link-btn" target="_blank" rel="noreferrer"><i class="fa-solid fa-play"></i> Demo</a>
             </div>
           </div>
 
